@@ -6,7 +6,7 @@
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
       {{ partial "post-tags.html" . }}
     </div>
-    {{ with .Params.description }}<p class="post-description">{{ . }}</p>{{ end }}
+    {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
   </li>
   {{ end }}
 </ul>
