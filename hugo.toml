@@ -3,8 +3,20 @@ languageCode = "en-us"
 title = "u2usvc"
 capitalizeListTitles = false
 
-[params]
-  allowedTags = ["sys", "infra", "web2", "web3", "malware", "devops", "net", "bin", "wireless", "ai", "hardware", "misc"]
+[params.allowedTags]
+  sys = { description = "native" }
+  infra = { description = "AD-related" }
+  web2 = { description = "web services" }
+  fin = { description = "fintech/blockchain", green = true }
+  malware = { description = "evasion/C2/RE" }
+  devops = { description = "cloud/k8s-related" }
+  net = { description = "network-related" }
+  bin = { description = "kernelmode/sandboxes", green = true }
+  wireless = { description = "RF/telephony", green = true }
+  ai = { description = "AI / big data", green = true }
+  ics = { description = "industrial automation" }
+  hardware = { description = "hardware/microcode", green = true }
+  misc = {}
 
 [markup]
   [markup.highlight]

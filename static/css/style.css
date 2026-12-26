@@ -262,6 +262,11 @@ ul.post-tags li a {
   white-space: nowrap;
 }
 
+.tag-filter a.tag-green,
+ul.post-tags li a.tag-green {
+  color: #98c379;
+}
+
 ul.post-tags li a::before {
   content: "#";
 }
